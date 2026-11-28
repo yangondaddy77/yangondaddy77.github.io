@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-11-28T13:03:20+09:00",
+  "updatedAt": "2026-11-29T03:21:44+09:00",
   "posts": [
+    {
+      "blog": "music",
+      "logNo": "224496207693",
+      "title": "꿈꾸던 어른이 되었나요, 멜론 1위인데 작사·작곡 저작권료는 0원",
+      "url": "https://blog.naver.com/jpopsakurazaka/224496207693",
+      "publishedAt": "2026-11-28T20:47:41+09:00",
+      "category": "요즘뭐해"
+    },
+    {
+      "blog": "music",
+      "logNo": "224496193904",
+      "title": "히게단 에버그린 가사 없는 신곡 정보, 포켓몬 30주년 스페셜 MV 야마다 나오코·MADHOUSE",
+      "url": "https://blog.naver.com/jpopsakurazaka/224496193904",
+      "publishedAt": "2026-11-28T20:30:41+09:00",
+      "category": "신곡정보"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224496178858",
+      "title": "구자욱 FA, 타격왕에 KS MVP인데 \"아직 아무런 제시가 없었다\"",
+      "url": "https://blog.naver.com/yangon_daddy/224496178858",
+      "publishedAt": "2026-11-28T20:11:18+09:00",
+      "category": "내맘대로 야구"
+    },
     {
       "blog": "sports",
       "logNo": "224495552323",
