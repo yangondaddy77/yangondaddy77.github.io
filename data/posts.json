@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-02T17:10:38+09:00",
+  "updatedAt": "2026-12-03T02:41:05+09:00",
   "posts": [
+    {
+      "blog": "music",
+      "logNo": "224501738844",
+      "title": "히게단 에버그린 가사 해석, 포켓몬 30주년 스페셜 MV 야마다 나오코·MADHOUSE",
+      "url": "https://blog.naver.com/jpopsakurazaka/224501738844",
+      "publishedAt": "2026-12-02T21:06:24+09:00",
+      "category": "신곡정보"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224501723236",
+      "title": "신인감독 김연경2 원더독스, 베트남 1위 꺾고 4연승에도 김연경 \"별것도 아니다\"",
+      "url": "https://blog.naver.com/yangon_daddy/224501723236",
+      "publishedAt": "2026-12-02T20:52:35+09:00",
+      "category": "내맘대로 기타 스포츠"
+    },
     {
       "blog": "sports",
       "logNo": "224500240866",
