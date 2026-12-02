@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-01T20:02:37+09:00",
+  "updatedAt": "2026-12-02T17:10:38+09:00",
   "posts": [
+    {
+      "blog": "sports",
+      "logNo": "224500240866",
+      "title": "노구치 사쿠라 올스타 팬투표, 춤은 민망하다는데 1위는 따 놓은 당상",
+      "url": "https://blog.naver.com/yangon_daddy/224500240866",
+      "publishedAt": "2026-12-02T12:00:00+09:00",
+      "category": "내맘대로 농구"
+    },
+    {
+      "blog": "music",
+      "logNo": "224500306708",
+      "title": "히게단 가사 해석, 드라마 silent 주제가가 말한 '말은 눈의 결정'",
+      "url": "https://blog.naver.com/jpopsakurazaka/224500306708",
+      "publishedAt": "2026-12-02T07:00:00+09:00",
+      "category": "싱글정보"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224500224202",
+      "title": "손흥민 LAFC 3차전, 멀티골 다음은 이기면 댈러스 지면 시즌 끝",
+      "url": "https://blog.naver.com/yangon_daddy/224500224202",
+      "publishedAt": "2026-12-02T07:00:00+09:00",
+      "category": "내맘대로 축구"
+    },
+    {
+      "blog": "music",
+      "logNo": "224500270380",
+      "title": "제니 빌보드 연말 차트, 52주 중 40주 댄스 1위로 연말 정상",
+      "url": "https://blog.naver.com/jpopsakurazaka/224500270380",
+      "publishedAt": "2026-12-01T21:20:04+09:00",
+      "category": "빌보드 HOT100"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224500201777",
+      "title": "노시환 한화 잔류 보도, 비행기표까지 끊었는데 남은 건 11년 307억",
+      "url": "https://blog.naver.com/yangon_daddy/224500201777",
+      "publishedAt": "2026-12-01T20:24:26+09:00",
+      "category": "내맘대로 야구"
+    },
     {
       "blog": "sports",
       "logNo": "224499628817",
