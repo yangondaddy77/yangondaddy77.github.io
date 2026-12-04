@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-03T21:47:55+09:00",
+  "updatedAt": "2026-12-04T20:09:04+09:00",
   "posts": [
+    {
+      "blog": "sports",
+      "logNo": "224504253045",
+      "title": "제안 없다던 구자욱, 일주일 만에 SSG와 8년 308억",
+      "url": "https://blog.naver.com/yangon_daddy/224504253045",
+      "publishedAt": "2026-12-04T18:02:12+09:00",
+      "category": "내맘대로 야구"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224504247901",
+      "title": "손흥민 LAFC, 슈팅 1개로 끝난 3차전 0-1, 플레이오프 탈락",
+      "url": "https://blog.naver.com/yangon_daddy/224504247901",
+      "publishedAt": "2026-12-04T17:57:44+09:00",
+      "category": "내맘대로 축구"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224503505539",
+      "title": "김도영 프로야구대상까지, 45홈런으로 일주일 새 최고상 세 개",
+      "url": "https://blog.naver.com/yangon_daddy/224503505539",
+      "publishedAt": "2026-12-04T07:38:31+09:00",
+      "category": "내맘대로 야구"
+    },
     {
       "blog": "sports",
       "logNo": "224502161813",
