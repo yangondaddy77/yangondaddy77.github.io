@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-05T12:43:19+09:00",
+  "updatedAt": "2026-12-06T03:51:50+09:00",
   "posts": [
+    {
+      "blog": "sports",
+      "logNo": "224505401506",
+      "title": "가네다 마나·노구치 사쿠라 일본 듀오 30점, 신한은행 2연패 끊었다",
+      "url": "https://blog.naver.com/yangon_daddy/224505401506",
+      "publishedAt": "2026-12-05T22:00:00+09:00",
+      "category": "내맘대로 농구"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224505363302",
+      "title": "최준용 \"말리지 마세요\" 미국 도전 끝에 일본행, 이현중이 우승한 나가사키와 계약",
+      "url": "https://blog.naver.com/yangon_daddy/224505363302",
+      "publishedAt": "2026-12-05T20:25:01+09:00",
+      "category": "내맘대로 농구"
+    },
+    {
+      "blog": "music",
+      "logNo": "224505323989",
+      "title": "Pretender 뜻 가사 해석 · 히게단(Official髭男dism) 프리텐더 번역 노래방 번호 총정리",
+      "url": "https://blog.naver.com/jpopsakurazaka/224505323989",
+      "publishedAt": "2026-12-05T20:00:00+09:00",
+      "category": "싱글정보"
+    },
+    {
+      "blog": "music",
+      "logNo": "224505315904",
+      "title": "back number(백넘버) 크리스마스송 200만 포인트, 「恋」까지 13번째 밀리언",
+      "url": "https://blog.naver.com/jpopsakurazaka/224505315904",
+      "publishedAt": "2026-12-05T19:25:06+09:00",
+      "category": "빌보드 HOT100"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224505175334",
+      "title": "이현중 G리그 결승 3점, 1점만 내줘도 지는 134-136에서 던진 페이드어웨이",
+      "url": "https://blog.naver.com/yangon_daddy/224505175334",
+      "publishedAt": "2026-12-05T18:40:00+09:00",
+      "category": "내맘대로 농구"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224505170669",
+      "title": "원태인 FA, 강민호는 \"편하게 계약해라, 빨리\" 삼성 단장은 \"올인해야 되는 상황\"",
+      "url": "https://blog.naver.com/yangon_daddy/224505170669",
+      "publishedAt": "2026-12-05T16:29:18+09:00",
+      "category": "내맘대로 야구"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224505060015",
+      "title": "손흥민 LAFC 새 감독 낭시, 결승에서 LAFC를 두 번 꺾은 감독",
+      "url": "https://blog.naver.com/yangon_daddy/224505060015",
+      "publishedAt": "2026-12-05T14:26:44+09:00",
+      "category": "내맘대로 축구"
+    },
     {
       "blog": "sports",
       "logNo": "224504540464",
