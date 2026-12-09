@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-09T07:00:24+09:00",
+  "updatedAt": "2026-12-09T15:55:14+09:00",
   "posts": [
+    {
+      "blog": "sports",
+      "logNo": "224509761219",
+      "title": "허인서가 골든글러브를 받자, 강민호가 꽃다발을 들고 왔다",
+      "url": "https://blog.naver.com/yangon_daddy/224509761219",
+      "publishedAt": "2026-12-09T13:04:55+09:00",
+      "category": "내맘대로 야구"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224509410578",
+      "title": "립시티 이현중, 3점 47.2%를 넣고 이젠 수비를 증명해야 한다",
+      "url": "https://blog.naver.com/yangon_daddy/224509410578",
+      "publishedAt": "2026-12-09T09:00:00+09:00",
+      "category": "내맘대로 농구"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224508969624",
+      "title": "원태인 팔로워 20만 5천, 잔류 발표 뒤 구자욱을 넘었다",
+      "url": "https://blog.naver.com/yangon_daddy/224508969624",
+      "publishedAt": "2026-12-09T07:00:00+09:00",
+      "category": "내맘대로 야구"
+    },
     {
       "blog": "music",
       "logNo": "224509040415",
