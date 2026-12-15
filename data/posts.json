@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-14T11:06:47+09:00",
+  "updatedAt": "2026-12-15T16:52:49+09:00",
   "posts": [
+    {
+      "blog": "sports",
+      "logNo": "224516901747",
+      "title": "김도영 연봉 8억 원, 6년 차 최고 기록…이정후 7년 차 11억도 넘을까",
+      "url": "https://blog.naver.com/yangon_daddy/224516901747",
+      "publishedAt": "2026-12-15T12:43:09+09:00",
+      "category": "내맘대로 야구"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224516539142",
+      "title": "데뷔골 열하루 만에 결승골, 레인저스 김민수는 프리미어리그에 어울릴까",
+      "url": "https://blog.naver.com/yangon_daddy/224516539142",
+      "publishedAt": "2026-12-15T07:36:48+09:00",
+      "category": "내맘대로 축구"
+    },
     {
       "blog": "sports",
       "logNo": "224515126578",
