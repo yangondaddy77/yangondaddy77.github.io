@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-16T13:49:45+09:00",
+  "updatedAt": "2026-12-17T04:59:40+09:00",
   "posts": [
+    {
+      "blog": "sports",
+      "logNo": "224519363836",
+      "title": "연봉 2억 원 포기하고 키움행…함덕주, 다시 일어설 수 있을까",
+      "url": "https://blog.naver.com/yangon_daddy/224519363836",
+      "publishedAt": "2026-12-16T22:00:00+09:00",
+      "category": "내맘대로 야구"
+    },
+    {
+      "blog": "music",
+      "logNo": "224519422897",
+      "title": "EBiDAN 홍백가합전 첫 출연, 「Yes! 東京」 10그룹 매시업과 『Venue101』 발표 내용",
+      "url": "https://blog.naver.com/jpopsakurazaka/224519422897",
+      "publishedAt": "2026-12-16T21:57:57+09:00",
+      "category": "요즘뭐해"
+    },
+    {
+      "blog": "music",
+      "logNo": "224519379275",
+      "title": "히게단 宿命(슈쿠메이·숙명) 가사 해석·뜻, 고시엔역 열차 멜로디로 울린 응원가와 노래방 최고음",
+      "url": "https://blog.naver.com/jpopsakurazaka/224519379275",
+      "publishedAt": "2026-12-16T21:17:33+09:00",
+      "category": "싱글정보"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224519362177",
+      "title": "고교 때 관중석에서 보던 코트, 데뷔전 무대가 됐다…박우영, 선두 현대캐피탈 격파",
+      "url": "https://blog.naver.com/yangon_daddy/224519362177",
+      "publishedAt": "2026-12-16T21:01:49+09:00",
+      "category": "내맘대로 기타 스포츠"
+    },
     {
       "blog": "music",
       "logNo": "224517654556",
