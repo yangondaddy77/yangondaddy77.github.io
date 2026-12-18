@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-18T01:49:01+09:00",
+  "updatedAt": "2026-12-18T10:37:19+09:00",
   "posts": [
+    {
+      "blog": "music",
+      "logNo": "224521157357",
+      "title": "빌보드 핫100 1~14위 크리스마스곡…머라이어 캐리 통산 24주 1위",
+      "url": "https://blog.naver.com/jpopsakurazaka/224521157357",
+      "publishedAt": "2026-12-18T10:00:00+09:00",
+      "category": "빌보드 HOT100"
+    },
+    {
+      "blog": "music",
+      "logNo": "224520849668",
+      "title": "하타 모토히로 대표곡 입문 가이드, ひまわりの約束·Rain·鱗부터 20주년 신곡 フラグメンツ까지",
+      "url": "https://blog.naver.com/jpopsakurazaka/224520849668",
+      "publishedAt": "2026-12-18T08:00:00+09:00",
+      "category": "아티스트 소개"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224520828827",
+      "title": "21년 만에 돌아오는 시애틀 슈퍼소닉스, NBA 32개 팀 확장 구단주 윤곽",
+      "url": "https://blog.naver.com/yangon_daddy/224520828827",
+      "publishedAt": "2026-12-18T07:00:00+09:00",
+      "category": "내맘대로 농구"
+    },
     {
       "blog": "music",
       "logNo": "224520900741",
