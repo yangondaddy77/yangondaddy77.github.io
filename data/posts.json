@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-22T04:53:50+09:00",
+  "updatedAt": "2026-12-22T12:25:45+09:00",
   "posts": [
+    {
+      "blog": "sports",
+      "logNo": "224525698214",
+      "title": "맨유, 아스널에 2-3 패배…90년 만의 크리스마스 최하위, 포체티노는 성탄절에도 훈련한다",
+      "url": "https://blog.naver.com/yangon_daddy/224525698214",
+      "publishedAt": "2026-12-22T11:00:00+09:00",
+      "category": "내맘대로 축구"
+    },
+    {
+      "blog": "music",
+      "logNo": "224526002695",
+      "title": "그린보이즈(GRe4N BOYZ) 멤버·대표곡 정리, 키세키 부른 GReeeeN의 새 이름",
+      "url": "https://blog.naver.com/jpopsakurazaka/224526002695",
+      "publishedAt": "2026-12-22T07:55:31+09:00",
+      "category": "아티스트 소개"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224525746598",
+      "title": "델라로사 13분 12점, 신한은행 25점 차 완승으로 단독 1위 탈환",
+      "url": "https://blog.naver.com/yangon_daddy/224525746598",
+      "publishedAt": "2026-12-22T07:00:00+09:00",
+      "category": "내맘대로 농구"
+    },
     {
       "blog": "music",
       "logNo": "224525671985",
