@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-23T02:38:14+09:00",
+  "updatedAt": "2026-12-23T11:41:06+09:00",
   "posts": [
+    {
+      "blog": "sports",
+      "logNo": "224527425163",
+      "title": "듀란트 종신계약, 나이키가 먼저 끊었다",
+      "url": "https://blog.naver.com/yangon_daddy/224527425163",
+      "publishedAt": "2026-12-23T07:51:26+09:00",
+      "category": "내맘대로 농구"
+    },
+    {
+      "blog": "music",
+      "logNo": "224527045231",
+      "title": "2026 SBS 가요대전 출연진·방송시간 정리, 24일·25일 라인업과 MC",
+      "url": "https://blog.naver.com/jpopsakurazaka/224527045231",
+      "publishedAt": "2026-12-23T07:00:00+09:00",
+      "category": "내한공연·라이브"
+    },
     {
       "blog": "music",
       "logNo": "224527038643",
