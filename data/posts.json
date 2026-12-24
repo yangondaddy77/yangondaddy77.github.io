@@ -1,6 +1,38 @@
 {
-  "updatedAt": "2026-12-24T11:50:24+09:00",
+  "updatedAt": "2026-12-25T02:24:00+09:00",
   "posts": [
+    {
+      "blog": "music",
+      "logNo": "224529784295",
+      "title": "빌보드 재팬 1위 초토큐 91만 장, 요네즈 켄시 신곡은 2위로 출발",
+      "url": "https://blog.naver.com/jpopsakurazaka/224529784295",
+      "publishedAt": "2026-12-24T21:28:00+09:00",
+      "category": "빌보드 HOT100"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224529756188",
+      "title": "맨유 18년 만에 한국 오나…90년 만의 꼴찌 팀이 아시아로 가는 사정",
+      "url": "https://blog.naver.com/yangon_daddy/224529756188",
+      "publishedAt": "2026-12-24T20:56:48+09:00",
+      "category": "내맘대로 축구"
+    },
+    {
+      "blog": "sports",
+      "logNo": "224529177536",
+      "title": "최정민 1만 6513표, 남녀 통틀어 올스타 최다 득표",
+      "url": "https://blog.naver.com/yangon_daddy/224529177536",
+      "publishedAt": "2026-12-24T12:41:03+09:00",
+      "category": "내맘대로 기타 스포츠"
+    },
+    {
+      "blog": "music",
+      "logNo": "224529174799",
+      "title": "아이유 정규 6집 Unknown Person 트랙리스트 12곡과 월드투어 일정, 6년 만의 컴백 타이틀곡은 Good girl recipe",
+      "url": "https://blog.naver.com/jpopsakurazaka/224529174799",
+      "publishedAt": "2026-12-24T12:38:56+09:00",
+      "category": "요즘뭐해"
+    },
     {
       "blog": "sports",
       "logNo": "224528820673",
